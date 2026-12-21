@@ -19,3 +19,6 @@ server:
 app:
   branch-name: Nha Thuoc So 1
   hotline: 19001234
+
+pharmacy:
+  vat-rate: 5
