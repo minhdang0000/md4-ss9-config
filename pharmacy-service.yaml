@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: pharmacy-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pharmacy_db
+    username: postgres
+    password: your_password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8081
+
+app:
+  branch-name: Nha Thuoc So 1
+  hotline: 19001234
